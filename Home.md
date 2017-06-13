@@ -15,4 +15,4 @@ Follow each step, to install and configure SlashDiablo.
 +[Rules](https://www.reddit.com/r/slashdiablo/wiki/index/about#wiki_a.29rules)  
 +[Ladder Website](https://ladder.slashdiablo.net/exp/overall)  
 +[Armory Website](https://armory.slashgaming.net) 
-+[khaos panda Twitch](https://www.twitch.tv/khaos_panda)
++[khaos panda Twitch](https://www.twitch.tv/khaos_panda)  
