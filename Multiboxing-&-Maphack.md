@@ -1,5 +1,5 @@
 Multiboxing  
-You can multibox with:  
+You can multibox with  
 + [d2ex](http://laserblue.org/dbghelp.dll) overwrite file in DiabloII folder  
 + [sandboxie](https://www.sandboxie.com/)  
 multiple comps are all allowed, however no more than 4 connections per ip, you're not here to play alone
