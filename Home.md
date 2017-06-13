@@ -3,6 +3,8 @@ Welcome to the SlashDiablo Setup wiki! ![](https://static-cdn.jtvnw.net/jtv_user
 
 This guide is for Windows operating systems.
 
-Follow each step, in its entirety, to install and configure SlashDiablo.
+Follow each step, to install and configure SlashDiablo.
 
----
+___
+
+test
