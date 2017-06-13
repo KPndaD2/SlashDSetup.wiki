@@ -1,5 +1,5 @@
 **Multiboxing**  
-with multiple computers is allowed, however no more than 4 connections per ip 
+with multiple computers is allowed, however no more than 4 connections per ip  
 You can multibox    
 + [d2ex](http://laserblue.org/dbghelp.dll) overwrite file in DiabloII folder  
 + [sandboxie](https://www.sandboxie.com/)  
