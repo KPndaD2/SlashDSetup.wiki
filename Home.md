@@ -7,8 +7,8 @@ This guide is for Windows operating systems.
 Follow each step, to install and configure SlashDiablo.
 ![](http://objexunlimited.com/objex/objexunlimited/wp-content/uploads/sites/3/2013/07/objex_unlimited_black_line.png) 
  **Slash Diablo is a BOT FREE Diablo II Community Server that runs on 1.13c**  
-![](http://objexunlimited.com/objex/objexunlimited/wp-content/uploads/sites/3/2013/07/objex_unlimited_black_line.png)
 [Install](https://github.com/KPndaD2/SlashDSetup/wiki/Installing-Diablo-2)  
+![](http://objexunlimited.com/objex/objexunlimited/wp-content/uploads/sites/3/2013/07/objex_unlimited_black_line.png)
 +**Helpful links**  
 + [SlashDiablo Subreddit](https://www.reddit.com/r/slashdiablo/)  
 + [Discord Server](https://discordapp.com/invite/0Xeb4YQwnUVhxisY)  
