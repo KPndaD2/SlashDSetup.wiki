@@ -14,5 +14,5 @@ Follow each step, to install and configure SlashDiablo.
 +[Discord Server](https://discordapp.com/invite/0Xeb4YQwnUVhxisY)  
 +[Rules](https://www.reddit.com/r/slashdiablo/wiki/index/about#wiki_a.29rules)  
 +[Ladder Website](https://ladder.slashdiablo.net/exp/overall)  
-+[Armory Website](https://armory.slashgaming.net) 
++[Armory Website](https://armory.slashgaming.net)   
 +[khaospandaTwitch](https://www.twitch.tv/khaos_panda)  
