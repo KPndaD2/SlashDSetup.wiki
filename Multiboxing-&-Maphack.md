@@ -1,8 +1,8 @@
 **Multiboxing**  
-You can multibox with  
+with multiple computers is allowed, however no more than 4 connections per ip 
+You can multibox    
 + [d2ex](http://laserblue.org/dbghelp.dll) overwrite file in DiabloII folder  
 + [sandboxie](https://www.sandboxie.com/)  
-multiple comps are all allowed, however no more than 4 connections per ip  
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
 
 **Map Hack**  
