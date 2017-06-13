@@ -5,6 +5,5 @@ This guide is for Windows operating systems.
 
 Follow each step, to install and configure SlashDiablo.
 
-___
-
-test
+***
+t
