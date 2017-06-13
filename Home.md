@@ -6,3 +6,5 @@ This guide is for Windows operating systems.
 
 Follow each step, to install and configure SlashDiablo.
 ![](http://objexunlimited.com/objex/objexunlimited/wp-content/uploads/sites/3/2013/07/objex_unlimited_black_line.png)
+
+[Step One](https://github.com/KPndaD2/SlashDSetup/wiki/Installing-Diablo-2)
