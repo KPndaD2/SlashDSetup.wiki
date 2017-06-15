@@ -1,5 +1,5 @@
 **Make sure you run everything as administrator . In service pack 2**  
-![](http://imgur.com/oivEurA)  
+![](http://imgur.com/a/4y5Mq)  
 If your video card is newer please run Diablo 2 In windowed -w ![](http://i44.tinypic.com/x112jc.jpg)
 
 ![](http://imgur.com/3oYLK7H)
