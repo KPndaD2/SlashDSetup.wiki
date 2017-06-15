@@ -1,9 +1,8 @@
-**Make sure you run everything as administrator . In service pack 2**  ![](https://i.pictr.io/dTO7C.jpg)
+**Make sure you run everything as administrator . In service pack 2**  ![](https://i.pictr.io/dT5J3.jpg)  
+ 
+If your video card is newer please run Diablo 2 In windowed -w ![](https://i.pictr.io/dTO7C.jpg)    
 
-![](http://imgur.com/a/4y5Mq)  
-If your video card is newer please run Diablo 2 In windowed -w ![](http://i67.tinypic.com/s3pw29.jpg)
-
-![](http://imgur.com/3oYLK7H)
+![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
 If not starting from Scratch Please!
 **Rename or delete your old Diablo2 folder**  
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
