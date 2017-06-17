@@ -23,8 +23,8 @@ Just like Battlenet, to trigger Diablo Clone Event, one has to sell **ONE** Ston
 Instead of the 6 months ladders, our ladders are a bit shorter at approximately 4 months. We thus get an extra reset experience per year.  
 
 **10 days to Expire characters**    
-
 There is no such thing here. Every character created is automatically saved and will not expire.  
+
 **Realm down/ games joining games to fast**  
 You can are able to make as many short games as you want without the fear of getting "realm down". You will only get blocked if you get caught botting or duping.  
 
