@@ -1,4 +1,5 @@
 Slash Diablo is a Vanilla Diablo 2 experience without the bots / dupes / hackers that bnet has. Multiboxing, maximum 4 per IP, and maphack are allowed but not required. Any other automated feature will result in a ban including chicken, auto tele etcetera.   
+***
 **Global Chat bots / Trade Bots**  
 When you log into Slash Diablo and join the chat you will see a "Chat" bot with a blue name, these are so anyone subbed to this bot is able to chat with each other without being on each others friends list. Same with Trading You are able to use the trade bot to talk to anyone subbed to that bot.  
 
