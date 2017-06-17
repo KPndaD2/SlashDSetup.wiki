@@ -14,7 +14,7 @@ Download 1.13 as [Torrent](http://bit.ly/1R7OcWK)
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
 Update to [1.13c](http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe)
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
-Set Slash Diablo as default gateway buy using the [GateWayEditor](http://www.icyhell.net/download/1314/)  
+Set Slash Diablo as default gateway by using the [GateWayEditor](http://www.icyhell.net/download/1314/)  
 > Name: Slash  
 > Zone: -6   
 > IP: play.slashdiablo.net  
