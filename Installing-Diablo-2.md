@@ -20,6 +20,6 @@ Set Slash Diablo as default gateway buy using the [GateWayEditor](http://www.icy
 > IP: play.slashdiablo.net  
 > OK, Click on it and then hit Set to Chosen Gateway or ALT+C  
 
-replace the [.reg](https://drive.google.com/file/d/0BwtmRlAuN2x8SThfaEZPNm1qdTQ/view?usp=sharing) run file.  
+replace the [.reg](https://drive.google.com/file/d/0BwtmRlAuN2x8SThfaEZPNm1qdTQ/view?usp=sharing) Download into Diablo2 folder and run.  
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
 **Make sure you run everything as administrator . In service pack 2** 
