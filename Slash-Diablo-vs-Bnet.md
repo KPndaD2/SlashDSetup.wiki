@@ -25,8 +25,8 @@ Instead of the 6 months ladders, our ladders are a bit shorter at approximately 
 **10 days to Expire characters**    
 
 There is no such thing here. Every character created is automatically saved and will not expire.  
-
 **Realm down/ games joining games to fast**  
 You can are able to make as many short games as you want without the fear of getting "realm down". You will only get blocked if you get caught botting or duping.  
-**CD key Check**  
-You will need a valid set of keys only to install the game. Keys are not checked further when connecting to the server. This means that a key that was banned from Battlenet, or one that's already in use, will work just fine.  
+
+**CD key Check**    
+You will need a valid set of keys only to install the game. Keys are not checked further when connecting to the server. This means that a key that was banned from Battlenet, or one that's already in use, will work just fine. 
