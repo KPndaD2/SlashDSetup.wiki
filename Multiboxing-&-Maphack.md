@@ -13,4 +13,4 @@ Please place all files into DiabloII folder. **RUN BH.Injector.exe AS ADMINISTRA
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)  
 
 _Why allow maphack_?  
-_A lot of us have families and jobs. Its nice to have to save a bit of time when grinding. But of course you don't have to use it_!
+_A lot of us have families and jobs. Its nice to have to save a bit of time when grinding. But of course you don't have to use it_! Also [Quality of Life improvements](https://github.com/KPndaD2/SlashDSetup/wiki/Quality-of-Life-Features)
