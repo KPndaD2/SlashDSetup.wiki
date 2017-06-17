@@ -11,6 +11,7 @@ Please place all files into DiabloII folder. **RUN BH.Injector.exe AS ADMINISTRA
 + [LOLI BH](http://downloads.slashgaming.net/maphack.zip)  
 + [1.5.2s BH](https://github.com/slippittydo/slashdiablo-maphack/releases/download/1.5s2-1.13c/BH.1.5s2-1.13c.zip)  
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)  
+
 Why allow maphack?
 
 A lot of us have families and jobs. Its nice to have to save a bit of time when grinding. But of course you don't have to use it!
