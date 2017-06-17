@@ -1,9 +1,11 @@
-BH Maphack also has some quality of life features and keyboard Short cuts!  
+BH Maphack also has some quality of life features and keyboard short cuts!  
 
 `Shift+RightClick = Fast move to stash`  
 `ctrl+RightClick = Fast drop to ground`  
 `ctrl+shift+RightClick = Fast move to cube`    
- 
+
+`Auto Party/ Auto loot`  
+`Inspect other players gear`   
 **XP Bar / Per Second**  
 ![](https://i.pictr.io/dc7R9.jpg)  
 
