@@ -2,13 +2,12 @@ Slash Diablo is a Vanilla Diablo 2 experience without the bots / dupes / hackers
 **Global Chat bots / Trade Bots**  
 When you log into Slash Diablo and join the chat you will see a "Chat" bot with a blue name, these are so anyone subbed to this bot is able to chat with each other without being on each others friends list. Same with Trading You are able to use the trade bot to talk to anyone subbed to that bot.  
 
-`To add it use: `
-`//sub chat`
-`//sub trade`
-`//sub hc`
-`To chat over it send use the commands:`
-`//chat message`
-`//trade message`
+`To add it use: `  
+`//sub chat`  
+`//sub trade`  
+`To chat over it send use the commands:`  
+`//chat message`  
+`//trade message`  
 
 **Diablo Clone**  
 Just like Battlenet, to trigger Diablo Clone Event, one has to sell **ONE** Stone of Jordan (soj) in a hell game. This means that **EVERY** soj sold will spawn a Diablo Clone, Diablo will spawn in every game Ladder/Non-Ladder, Hardcore/Softcore, Classic/Expansion. No matter where the soj was sold.  
