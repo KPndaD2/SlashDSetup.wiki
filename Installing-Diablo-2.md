@@ -16,7 +16,7 @@ Update to [1.13c](http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
 Set Slash Diablo as default gateway buy using the [GateWayEditor](http://www.icyhell.net/download/1314/)  
 > Name: Slash  
-> Zone: -6 (Seems this is only for the time shown in-game(?)  
+> Zone: -6   
 > IP: play.slashdiablo.net  
 > OK, Click on it and then hit Set to Chosen Gateway or ALT+C  
 
