@@ -31,7 +31,7 @@ Set Slash Diablo as default gateway by using the Gateway Editor
 > IP: play.slashdiablo.net  
 5. click OK, Click on it and then hit Set to Chosen Gateway or ALT+C![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)  
 
-Replacing the registry file Easiest option
+Set Slash Diablo as default gateway by Replacing the registry file Easiest option
 
 1. Download .reg into Diablo2 folder
 2. run file![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)  
