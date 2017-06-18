@@ -3,7 +3,7 @@
 
 **Help**    
 * [Installing Diablo 2](https://github.com/KPndaD2/SlashDSetup/wiki/Installing-Diablo-2) 
-* [Text Instructions for installing Diablo 2](https://github.com/KPndaD2/SlashDSetup/wiki/Text-Instructions) 
+* [Step by step Text for installing Diablo 2](https://github.com/KPndaD2/SlashDSetup/wiki/Text-Instructions) 
 * [Multiboxing & Maphack](https://github.com/KPndaD2/SlashDSetup/wiki/Multiboxing-&-Maphack)
 * [Quality of Life Features](https://github.com/KPndaD2/SlashDSetup/wiki/Quality-of-Life-Features)  
 * [Discord](https://github.com/KPndaD2/SlashDSetup/wiki/Discord)
