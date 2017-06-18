@@ -38,7 +38,7 @@ Set Slash Diablo as default gateway by Replacing the registry file Easiest optio
 
 Installing Multibox
 
-Download any of the multibox tools. d2gfx dll or d2ex are the easiest. Take the file that is downloaded and drop it into the Diablo II folder overwrite the old file. You should be able to double click diablo II short as many times as you want now. 
+Download any of the multibox tools. d2gfx dll or d2ex are the easiest. Take the file that is downloaded and drop it into the Diablo II folder overwrite the old file. You should be able to double click diablo II shortcut as many times as you want now. 
 
 **( ONLY 4 BOXES ARE ALLOWED ON ONE IP )**
 ![](http://mediad.publicbroadcasting.net/p/wunc/files/styles/x_large/public/201606/black_line.gif)
